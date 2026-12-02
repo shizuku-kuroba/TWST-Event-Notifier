@@ -347,7 +347,7 @@
     "end": "2020-12-14T14:59:00+09:00",
     "description": "",
     "type": "event",
-    "uid": "twst-aa9861e832bcb5bce919f76a0e15e2325b348062@twst-kamigame-notifier"
+    "uid": "twst-47004edec6a242a9434181f67548845040d6f72b@twst-kamigame-notifier"
   },
   "第2回NRC統一試験|2020-12-14T16:00:00+09:00": {
     "discovered_at": "2026-07-03T15:01:38.703561+00:00",
@@ -528,6 +528,16 @@
     "description": "",
     "type": "event",
     "uid": "twst-6780eb259391ad6bd1d41e5bb249ba07f2ff64ae@twst-kamigame-notifier"
+  },
+  "強化合宿 NRC寮合同編|2021-04-12T16:00:00+09:00": {
+    "discovered_at": "2026-07-03T15:01:38.703561+00:00",
+    "title": "強化合宿 NRC寮合同編",
+    "url": "https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/133259293163051082.html",
+    "start": "2021-04-12T16:00:00+09:00",
+    "end": "2021-04-20T14:59:00+09:00",
+    "description": "",
+    "type": "event",
+    "uid": "twst-aa9861e832bcb5bce919f76a0e15e2325b348062@twst-kamigame-notifier"
   },
   "ラギー バースデーキャンペーン|2021-04-16T16:00:00+09:00": {
     "discovered_at": "2026-07-03T15:01:38.703561+00:00",
@@ -848,16 +858,6 @@
     "description": "",
     "type": "event",
     "uid": "twst-6cbe945569fc2d2829c15d622c701c22a0fbb45f@twst-kamigame-notifier"
-  },
-  "強化合宿 NRC寮合同編|2021-12-13T16:00:00+09:00": {
-    "discovered_at": "2026-07-03T15:01:38.703561+00:00",
-    "title": "強化合宿 NRC寮合同編",
-    "url": "https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/133259293163051082.html",
-    "start": "2021-12-13T16:00:00+09:00",
-    "end": "2021-12-24T14:59:00+09:00",
-    "description": "",
-    "type": "event",
-    "uid": "twst-47004edec6a242a9434181f67548845040d6f72b@twst-kamigame-notifier"
   },
   "復刻イデア バースデーキャンペーン|2021-12-17T16:00:00+09:00": {
     "discovered_at": "2026-07-03T15:01:38.703561+00:00",
@@ -4008,6 +4008,16 @@
     "description": "ツイステッドワンダーランド(ツイステ)のルーク歴代誕生日ガチャ（バースデーガチャ）は引くべき？をご紹介！おめかしルークやユニオンルーク、ブルームルーク、プラチナルーク、くつろぎルークの性能、関連家具についても解説しているので、ツイステ攻略の参考にどうぞ。",
     "type": "gacha",
     "uid": "twst-d5dae5540154eff893607bb7c1b03ff9d57098cd@twst-kamigame-notifier"
+  },
+  "復刻ナイトメアクリスマス|2026-12-04T16:00:00+09:00": {
+    "discovered_at": "2026-12-02T12:10:52.326952+00:00",
+    "title": "復刻ナイトメアクリスマス",
+    "url": "https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/396767254970152698.html",
+    "start": "2026-12-04T16:00:00+09:00",
+    "end": "2026-12-28T14:59:00+09:00",
+    "description": "ツイステの復刻イベント「Lost in the Book with Tim Burton's The Nightmare Before Christmas~初めてのクリスマス～」の攻略情報を掲載。イベントの進め方や入手できるカードや家具なども紹介しているため、復刻クリスマス2025を攻略する時の参考にどうぞ。",
+    "type": "event",
+    "uid": "twst-f1ff9aab7e32b22e8a9de654bac7c840aaea2ee6@twst-kamigame-notifier"
   },
   "ツムステ（イデア＆ラギー）PU|https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/317366656730971300.html": {
     "discovered_at": "2026-07-29T13:56:19.528526+00:00",
