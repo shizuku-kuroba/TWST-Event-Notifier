@@ -1334,6 +1334,14 @@ UID:twst-7c28eb1df3f29e079228b8880a22658b975c4833@twst-kamigame-notifier
 URL:https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/180769030544569012.html
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:ツイステの「ニューイヤーキャンペーン2027」の最新情報まとめをご紹介！イベント「Sam's New Year Sale 2027」の開催や新春の衣ガチャの情報、ニューイヤーパック、アイテムドロップ率UP、期間限定背景の追加や、イベントに向けてやるべきことも紹介しているので、ツイステッドワンダーランド攻略の参考にどうぞ。\n\n詳細連結: https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/453302311184292085.html
+DTEND:20270115T055900Z
+DTSTART:20261231T150000Z
+SUMMARY:ニューイヤーキャンペーン2027
+UID:twst-c8d9591790dda25c2f831740a731c81018c7aaa7@twst-kamigame-notifier
+URL:https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/453302311184292085.html
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:\n\n詳細連結: https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/190528501760145463.html
 DTEND:20220106T055900Z
 DTSTART:20211231T070000Z
@@ -1512,6 +1520,14 @@ DTSTART:20250131T070000Z
 SUMMARY:7章Chapter12中編
 UID:twst-4561bac1e34cae0e0a4f70bfd2091d523cc9c39c@twst-kamigame-notifier
 URL:https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/346744195857268883.html
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:ツイステの正月イベント「Sam's New Year Sale 2027」の攻略情報をご紹介。DAY1～14までの報酬情報、限定衣装「新春の衣」のSRカード入手、あらすじについても掲載。ツイステッドワンダーランド正月イベント攻略の参考にどうぞ。\n\n詳細連結: https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/454470082962144926.html
+DTEND:20270115T055900Z
+DTSTART:20261231T150000Z
+SUMMARY:Sam's New Year Sale 2027
+UID:twst-0d975420f6f5fa0f20c9c684456b1a7139dd6b27@twst-kamigame-notifier
+URL:https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/454470082962144926.html
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:ツイステッドワンダーランド(ツイステ)のツイステ×ツムツムコラボ「ようこそ！ツムステッドワンダーランド」の攻略方法をご紹介！イベントの最新情報や詳細、攻略方法、報酬、ミッション内容などをまとめてありますので、ツムツムコラボイベント攻略の参考にどうぞ。\n\n詳細連結: https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/216159864513151260.html
@@ -1870,8 +1886,8 @@ URL:https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/21308369178043
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:\n\n詳細連結: https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/133259293163051082.html
-DTEND:20201214T055900Z
-DTSTART:20201201T070000Z
+DTEND:20211224T055900Z
+DTSTART:20211213T070000Z
 SUMMARY:強化合宿 NRC寮合同編
 UID:twst-47004edec6a242a9434181f67548845040d6f72b@twst-kamigame-notifier
 URL:https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/133259293163051082.html
@@ -2100,7 +2116,7 @@ URL:https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/13325929316305
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:ツイステのリリアの誕生日を記念した「バースデーキャンペーン」最新情報と内容をご紹介。リリア誕生日ガチャ（バースデーガチャ）の種類や、前回開催との違いも紹介しているので、ツイステッドワンダーランド攻略の参考にどうぞ。\n\n詳細連結: https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/190528501760145463.html
-DTEND:20270106T055900Z
+DTEND:20280106T055900Z
 DTSTART:20261231T070000Z
 SUMMARY:リリアバースデーキャンペーン
 UID:twst-ec1f43cb63856e9976e4bf9f96904b90e4019bad@twst-kamigame-notifier
@@ -2443,8 +2459,8 @@ URL:https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/17467730022110
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:\n\n詳細連結: https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/133259293163051082.html
-DTEND:20210420T055900Z
-DTSTART:20210412T070000Z
+DTEND:20201214T055900Z
+DTSTART:20201201T070000Z
 SUMMARY:強化合宿 NRC寮合同編
 UID:twst-aa9861e832bcb5bce919f76a0e15e2325b348062@twst-kamigame-notifier
 URL:https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/133259293163051082.html

@@ -347,7 +347,7 @@
     "end": "2020-12-14T14:59:00+09:00",
     "description": "",
     "type": "event",
-    "uid": "twst-47004edec6a242a9434181f67548845040d6f72b@twst-kamigame-notifier"
+    "uid": "twst-aa9861e832bcb5bce919f76a0e15e2325b348062@twst-kamigame-notifier"
   },
   "第2回NRC統一試験|2020-12-14T16:00:00+09:00": {
     "discovered_at": "2026-07-03T15:01:38.703561+00:00",
@@ -528,16 +528,6 @@
     "description": "",
     "type": "event",
     "uid": "twst-6780eb259391ad6bd1d41e5bb249ba07f2ff64ae@twst-kamigame-notifier"
-  },
-  "強化合宿 NRC寮合同編|2021-04-12T16:00:00+09:00": {
-    "discovered_at": "2026-07-03T15:01:38.703561+00:00",
-    "title": "強化合宿 NRC寮合同編",
-    "url": "https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/133259293163051082.html",
-    "start": "2021-04-12T16:00:00+09:00",
-    "end": "2021-04-20T14:59:00+09:00",
-    "description": "",
-    "type": "event",
-    "uid": "twst-aa9861e832bcb5bce919f76a0e15e2325b348062@twst-kamigame-notifier"
   },
   "ラギー バースデーキャンペーン|2021-04-16T16:00:00+09:00": {
     "discovered_at": "2026-07-03T15:01:38.703561+00:00",
@@ -858,6 +848,16 @@
     "description": "",
     "type": "event",
     "uid": "twst-6cbe945569fc2d2829c15d622c701c22a0fbb45f@twst-kamigame-notifier"
+  },
+  "強化合宿 NRC寮合同編|2021-12-13T16:00:00+09:00": {
+    "discovered_at": "2026-07-03T15:01:38.703561+00:00",
+    "title": "強化合宿 NRC寮合同編",
+    "url": "https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/133259293163051082.html",
+    "start": "2021-12-13T16:00:00+09:00",
+    "end": "2021-12-24T14:59:00+09:00",
+    "description": "",
+    "type": "event",
+    "uid": "twst-47004edec6a242a9434181f67548845040d6f72b@twst-kamigame-notifier"
   },
   "復刻イデア バースデーキャンペーン|2021-12-17T16:00:00+09:00": {
     "discovered_at": "2026-07-03T15:01:38.703561+00:00",
@@ -4164,7 +4164,7 @@
     "title": "リリアバースデーキャンペーン",
     "url": "https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/190528501760145463.html",
     "start": "2026-12-31T16:00:00+09:00",
-    "end": "2027-01-06T14:59:00+09:00",
+    "end": "2028-01-06T14:59:00+09:00",
     "description": "ツイステのリリアの誕生日を記念した「バースデーキャンペーン」最新情報と内容をご紹介。リリア誕生日ガチャ（バースデーガチャ）の種類や、前回開催との違いも紹介しているので、ツイステッドワンダーランド攻略の参考にどうぞ。",
     "type": "event",
     "uid": "twst-ec1f43cb63856e9976e4bf9f96904b90e4019bad@twst-kamigame-notifier"
@@ -4188,6 +4188,26 @@
     "description": "ツイステの新春シルバー&リドルガチャは引くべきか？をご紹介！ガチャで引ける新春シルバー&リドルの性能や関連家具についても解説しているため、ツイステ攻略の参考にどうぞ。",
     "type": "gacha",
     "uid": "twst-33808be73ea768d2c6830a391b6ab1a34c13c87a@twst-kamigame-notifier"
+  },
+  "Sam's New Year Sale 2027|2027-01-01T00:00:00+09:00": {
+    "discovered_at": "2027-01-01T01:06:47.894080+00:00",
+    "title": "Sam's New Year Sale 2027",
+    "url": "https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/454470082962144926.html",
+    "start": "2027-01-01T00:00:00+09:00",
+    "end": "2027-01-15T14:59:00+09:00",
+    "description": "ツイステの正月イベント「Sam's New Year Sale 2027」の攻略情報をご紹介。DAY1～14までの報酬情報、限定衣装「新春の衣」のSRカード入手、あらすじについても掲載。ツイステッドワンダーランド正月イベント攻略の参考にどうぞ。",
+    "type": "event",
+    "uid": "twst-0d975420f6f5fa0f20c9c684456b1a7139dd6b27@twst-kamigame-notifier"
+  },
+  "ニューイヤーキャンペーン2027|2027-01-01T00:00:00+09:00": {
+    "discovered_at": "2027-01-01T01:06:47.894080+00:00",
+    "title": "ニューイヤーキャンペーン2027",
+    "url": "https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/453302311184292085.html",
+    "start": "2027-01-01T00:00:00+09:00",
+    "end": "2027-01-15T14:59:00+09:00",
+    "description": "ツイステの「ニューイヤーキャンペーン2027」の最新情報まとめをご紹介！イベント「Sam's New Year Sale 2027」の開催や新春の衣ガチャの情報、ニューイヤーパック、アイテムドロップ率UP、期間限定背景の追加や、イベントに向けてやるべきことも紹介しているので、ツイステッドワンダーランド攻略の参考にどうぞ。",
+    "type": "event",
+    "uid": "twst-c8d9591790dda25c2f831740a731c81018c7aaa7@twst-kamigame-notifier"
   },
   "ツムステ（イデア＆ラギー）PU|https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/317366656730971300.html": {
     "discovered_at": "2026-07-29T13:56:19.528526+00:00",
